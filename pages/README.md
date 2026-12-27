@@ -6,7 +6,7 @@
 1. 打开 GitHub 仓库 Settings → Pages。
 2. 在 Build and deployment → Source 选择 GitHub Actions。
 3. 打开 Actions → Publish PTE Practice to GitHub Pages → Run workflow，选择 main。
-4. 等部署成功，在 Pages 设置页确认 URL，通常是 https://lwf15.github.io/pte-practice/。
+4. 等部署成功，在 Pages 设置页确认 URL，通常是 https://用户名.github.io/pte-practice/。
 
 ## 每日更新
 每天的题目仍写入 `pte-practice/data/YYYY-MM-DD.json`。推送到 main 后，工作流验证所有日期题库，生成静态网页并自动部署。每天另有一次计划构建作为补偿；GitHub 计划任务可能延迟。在线网页每60秒（可见时）检查一次题库，也可点击刷新档案。部署和缓存可能需要数分钟。
