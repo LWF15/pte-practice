@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-28",
+  "title": "Day 7 · Sustainable Urban Transport",
+  "topic": "城市交通与可持续发展（第一周混合复习）",
+  "difficulty": "中等入门 → 中等",
+  "minutes": 20,
+  "goal": "听写功能词与复数词尾，复述完整意群，并用因果关系组织短讲内容。",
+  "sections": [
+    {
+      "type": "WFD",
+      "title": "Write from Dictation",
+      "instructions": "4分钟；每句只听一次，按原词序完整输入。每题建议45–60秒（训练限时，非官方单题限时）。",
+      "items": [
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "Reliable public transport can reduce traffic congestion in major urban centres.",
+          "answer": "Reliable public transport can reduce traffic congestion in major urban centres.",
+          "explanation": "意群：Reliable public transport / can reduce traffic congestion / in major urban centres. 注意 transport 与 congestion 在此为不可数名词，centres 为复数；不要漏掉 can 和 in。"
+        },
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "The council has allocated additional funding to improve access to regional services.",
+          "answer": "The council has allocated additional funding to improve access to regional services.",
+          "explanation": "意群：The council / has allocated additional funding / to improve access to regional services. 注意 has allocated、funding（不可数）及 access to。"
+        },
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "Researchers examined whether changes in transport costs affected the travel choices of students.",
+          "answer": "Researchers examined whether changes in transport costs affected the travel choices of students.",
+          "explanation": "意群：Researchers examined / whether changes in transport costs / affected the travel choices of students. 注意 whether、costs、affected 的过去式和 choices 的复数。"
+        }
+      ]
+    },
+    {
+      "type": "RS",
+      "title": "Repeat Sentence",
+      "instructions": "3分钟；每句只听一次，录音复述15秒，尽量保持原词序。",
+      "items": [
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "Although cycling is affordable, some commuters lack access to safe routes.",
+          "answer": "Although cycling is affordable, some commuters lack access to safe routes.",
+          "explanation": "意群：Although cycling is affordable / some commuters / lack access to safe routes. 保留 although，不要将 affordable 换成 cheap；注意 commuters、routes 的复数词尾。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "The effectiveness of a transport policy depends on how people respond to it.",
+          "answer": "The effectiveness of a transport policy depends on how people respond to it.",
+          "explanation": "意群：The effectiveness of a transport policy / depends on / how people respond to it. 注意 depends 的第三人称单数及末尾 to it；避免中途重启句子。"
+        }
+      ]
+    },
+    {
+      "type": "RL",
+      "title": "Retell Lecture",
+      "instructions": "6分钟；只听一次，记关键词；录音结束后准备10秒，复述40秒。可用剩余时间回听自己的录音并复盘。",
+      "items": [
+        {
+          "prompt": "Listen to a short lecture about sustainable urban transport. Retell its main points in your own words.",
+          "script": "Many cities invest in public transport to reduce the number of private cars on the road. However, building new infrastructure alone does not guarantee that people will change how they travel. Buses and trains must be reliable, affordable and easy to reach. For example, a frequent bus service may attract few passengers if the nearest bus stop is too far from their homes. Another issue is the cost of travel for people on low incomes. Some councils therefore offer discounted fares and improve walking routes to stations. Together, these measures can increase public transport use while making essential services more accessible. Planners should evaluate both environmental benefits and social outcomes when choosing transport policies.",
+          "answer": "The lecture explains that investment in transport infrastructure alone is not enough to reduce car use. Public transport must be reliable, affordable and accessible. For instance, buses may attract few passengers if stops are too far away. Discounted fares and better walking routes can help people on low incomes. The speaker concludes that planners should consider both environmental benefits and social outcomes.",
+          "explanation": "自评内容4点：减少私家车的目标；基础设施不足以改变出行，服务须可靠、可负担、易到达；公交站距离或低收入群体的障碍及优惠票价、步行路线；兼顾环境与社会成效。每点自评0或1分（非官方分数）。同时关注发音、口语流利度。不要把原文逐字背出来，不要把例子误说成所有人均享受免费交通；用因果连接词串联信息。"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "title": "Academic Vocabulary & Collocations",
+      "instructions": "5分钟；每词使用一次。词汇训练非官方独立题型。",
+      "items": [
+        {
+          "prompt": "Local governments must ___ resources efficiently when planning new services.",
+          "choices": [
+            "allocate",
+            "reduce",
+            "assess",
+            "expand",
+            "address",
+            "strike"
+          ],
+          "answer": "allocate — allocate resources — distribute resources for a particular purpose; 分配资源",
+          "explanation": "Example: The university allocated additional resources to its research programme. 注意 allocate resources to a project。"
+        },
+        {
+          "prompt": "Better bus connections could help ___ traffic congestion near the university.",
+          "choices": [
+            "allocate",
+            "reduce",
+            "assess",
+            "expand",
+            "address",
+            "strike"
+          ],
+          "answer": "reduce — reduce traffic congestion — decrease the amount of traffic obstruction; 缓解交通拥堵",
+          "explanation": "Example: Flexible working hours can reduce traffic congestion. congestion 通常不可数。"
+        },
+        {
+          "prompt": "The research team will ___ the effectiveness of the revised policy.",
+          "choices": [
+            "allocate",
+            "reduce",
+            "assess",
+            "expand",
+            "address",
+            "strike"
+          ],
+          "answer": "assess — assess effectiveness — evaluate how well something works; 评估有效性",
+          "explanation": "Example: Researchers assessed the effectiveness of the new teaching method. assess 是动词，assessment 是名词。"
+        },
+        {
+          "prompt": "The council plans to ___ access to affordable transport in outer suburbs.",
+          "choices": [
+            "allocate",
+            "reduce",
+            "assess",
+            "expand",
+            "address",
+            "strike"
+          ],
+          "answer": "expand — expand access to — increase opportunities to use something; 扩大获得某事物的机会",
+          "explanation": "Example: Online courses can expand access to education. 使用 access to，不用 access of。"
+        },
+        {
+          "prompt": "The report recommends several measures to ___ inequality in transport provision.",
+          "choices": [
+            "allocate",
+            "reduce",
+            "assess",
+            "expand",
+            "address",
+            "strike"
+          ],
+          "answer": "address — address inequality — take action to deal with unequal conditions; 应对不平等",
+          "explanation": "Example: The policy aims to address inequality in access to healthcare. address a problem 表示着手解决，而非保证消除。"
+        },
+        {
+          "prompt": "Policy makers need to ___ a balance between affordability and service quality.",
+          "choices": [
+            "allocate",
+            "reduce",
+            "assess",
+            "expand",
+            "address",
+            "strike"
+          ],
+          "answer": "strike — strike a balance — find an acceptable compromise; 取得平衡（昨日搭配复习）",
+          "explanation": "Example: The university must strike a balance between cost and educational quality. 固定搭配 strike a balance between A and B。"
+        }
+      ]
+    }
+  ],
+  "review": "2分钟：标出 WFD 漏掉的功能词或词尾；用 cause → barrier → solution → outcome 四个关键词再复述一次 RL。重点复习 access to 和 strike a balance between。所有自评分数仅作训练反馈，不代表官方PTE预测成绩。"
+}
