@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-27",
+  "title": "Day 6 · Digital Privacy & Security",
+  "topic": "数字隐私与安全",
+  "difficulty": "中等入门",
+  "minutes": 18,
+  "goal": "听辨词形与长句意群，并练习学术段落朗读。",
+  "sections": [
+    {
+      "type": "FIB",
+      "title": "Listening Fill in the Blanks",
+      "instructions": "4分钟；先浏览7秒，播放一次，填入五个缺失词。",
+      "items": [
+        {
+          "prompt": "Digital services often collect information about their users in order to personalise (1) ___ and improve performance. However, collecting excessive amounts of data can create privacy (2) ___. Organisations should explain how personal information is processed and obtain (3) ___ when necessary. They should also restrict access to sensitive records and regularly review their security (4) ___. These measures can help prevent unauthorised disclosure. Ultimately, maintaining public trust requires a balance between technological (5) ___ and responsible data management.",
+          "script": "Digital services often collect information about their users in order to personalise recommendations and improve performance. However, collecting excessive amounts of data can create privacy risks. Organisations should explain how personal information is processed and obtain consent when necessary. They should also restrict access to sensitive records and regularly review their security procedures. These measures can help prevent unauthorised disclosure. Ultimately, maintaining public trust requires a balance between technological innovation and responsible data management.",
+          "answer": "1. recommendations\n2. risks\n3. consent\n4. procedures\n5. innovation",
+          "explanation": "每个拼写正确的缺失词计1分。注意 recommendations、risks、procedures 为复数；consent 与 innovation 在此语境通常作不可数名词。"
+        }
+      ]
+    },
+    {
+      "type": "RS",
+      "title": "Repeat Sentence",
+      "instructions": "4分钟；每题播放一次，15秒内复述。",
+      "items": [
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "Users should be informed about how their personal information is stored.",
+          "answer": "Users should be informed about how their personal information is stored.",
+          "explanation": "意群：Users should be informed / about how their personal information is stored.。注意 should be informed 的被动结构；不要遗漏 their。 兼顾内容、发音与流利度。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "Effective security policies require continuous monitoring and regular updates.",
+          "answer": "Effective security policies require continuous monitoring and regular updates.",
+          "explanation": "意群：Effective security policies / require continuous monitoring / and regular updates.。注意 policies、updates 的复数词尾。 兼顾内容、发音与流利度。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "The benefits of emerging technologies must be considered alongside their potential risks.",
+          "answer": "The benefits of emerging technologies must be considered alongside their potential risks.",
+          "explanation": "意群：The benefits of emerging technologies / must be considered / alongside their potential risks.。注意 must be considered 和 alongside；保留原词序。 兼顾内容、发音与流利度。"
+        }
+      ]
+    },
+    {
+      "type": "RA",
+      "title": "Read Aloud",
+      "instructions": "3分钟；准备30–40秒，按自然语速朗读。",
+      "items": [
+        {
+          "prompt": "The widespread use of digital platforms has created new opportunities for communication, education and commerce. Nevertheless, individuals must remain aware of the information they share online. Clear privacy policies and effective security practices can help organisations protect users while maintaining the benefits of technological innovation.",
+          "answer": "The widespread use of digital platforms / has created new opportunities / for communication, education and commerce.\nNevertheless, / individuals must remain aware of the information / they share online.\nClear privacy policies and effective security practices / can help organisations protect users / while maintaining the benefits of technological innovation.",
+          "explanation": "避免逐字停顿；注意 platforms、opportunities、policies、practices、benefits 的复数词尾；保持语速稳定，重读关键信息。"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "title": "Academic Vocabulary & Collocations",
+      "instructions": "5分钟；每个词使用一次，额外词汇训练，非官方独立题型。",
+      "items": [
+        {
+          "prompt": "Organisations should ___ access to confidential records.",
+          "choices": [
+            "mitigate",
+            "strike",
+            "protect",
+            "obtain",
+            "establish",
+            "restrict"
+          ],
+          "answer": "restrict — restrict access to — limit permission to enter or use; 限制访问",
+          "explanation": "Example: Only authorised personnel may access the database.\n注意 restrict access to，而不是 restrict access of。"
+        },
+        {
+          "prompt": "The company must ___ consent before sharing personal data.",
+          "choices": [
+            "mitigate",
+            "strike",
+            "protect",
+            "obtain",
+            "establish",
+            "restrict"
+          ],
+          "answer": "obtain — obtain consent — get permission; 获得同意",
+          "explanation": "Example: Researchers must obtain consent from participants.\n正式语境 obtain consent，不用 make consent。"
+        },
+        {
+          "prompt": "Regular system checks can help ___ security risks.",
+          "choices": [
+            "mitigate",
+            "strike",
+            "protect",
+            "obtain",
+            "establish",
+            "restrict"
+          ],
+          "answer": "mitigate — mitigate risks — reduce the severity of risks; 缓解风险",
+          "explanation": "Example: Access controls can mitigate the risk of data theft.\nmitigate 不代表完全消除。"
+        },
+        {
+          "prompt": "The institution needs to ___ a transparent data management policy.",
+          "choices": [
+            "mitigate",
+            "strike",
+            "protect",
+            "obtain",
+            "establish",
+            "restrict"
+          ],
+          "answer": "establish — establish a policy — set up formal rules; 制定政策",
+          "explanation": "Example: The university established a policy for research data.\nestablish policy 常与冠词 a 或复数 policies 搭配。"
+        },
+        {
+          "prompt": "Users should be able to ___ their personal information.",
+          "choices": [
+            "mitigate",
+            "strike",
+            "protect",
+            "obtain",
+            "establish",
+            "restrict"
+          ],
+          "answer": "protect — protect personal information — keep personal data safe; 保护个人信息",
+          "explanation": "Example: Encryption helps protect personal information.\nprotect ... from/against ...，不使用 protect ... of ...。"
+        },
+        {
+          "prompt": "Organisations must ___ a balance between privacy and innovation.",
+          "choices": [
+            "mitigate",
+            "strike",
+            "protect",
+            "obtain",
+            "establish",
+            "restrict"
+          ],
+          "answer": "strike — strike a balance — find a reasonable compromise; 取得平衡",
+          "explanation": "Example: The platform must strike a balance between convenience and security.\n固定搭配 strike a balance between A and B。"
+        }
+      ]
+    }
+  ],
+  "review": "restrict access to / obtain consent / strike a balance between；最后用2分钟检查错词并重读一次。"
+}
