@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-24",
+  "title": "Day 3 · Research Methods",
+  "topic": "研究方法",
+  "difficulty": "基础进阶",
+  "minutes": 19,
+  "goal": "从短句意群记忆过渡到学术讲座，记笔记并提取信息。",
+  "sections": [
+    {
+      "type": "WFD",
+      "title": "Write from Dictation",
+      "instructions": "每题播放一次，准确听写。每个正确且拼写准确的单词计1分（自评）。",
+      "items": [
+        {
+          "prompt": "Listen and type the sentence.",
+          "script": "The researchers collected data from several independent sources.",
+          "answer": "The researchers collected data from several independent sources.",
+          "explanation": "检查冠词、介词、拼写、复数词尾与单词顺序。"
+        },
+        {
+          "prompt": "Listen and type the sentence.",
+          "script": "All participants were asked to complete an online questionnaire.",
+          "answer": "All participants were asked to complete an online questionnaire.",
+          "explanation": "检查冠词、介词、拼写、复数词尾与单词顺序。"
+        },
+        {
+          "prompt": "Listen and type the sentence.",
+          "script": "The findings suggest that further investigation is required.",
+          "answer": "The findings suggest that further investigation is required.",
+          "explanation": "检查冠词、介词、拼写、复数词尾与单词顺序。"
+        }
+      ]
+    },
+    {
+      "type": "RL",
+      "title": "Retell Lecture",
+      "instructions": "听一次，准备10秒，作答40秒。",
+      "items": [
+        {
+          "prompt": "Research Methods — Listen and retell in your own words.",
+          "script": "When researchers investigate a problem, they often choose between quantitative and qualitative methods. Quantitative research involves collecting numerical data, which can be analysed statistically. For example, a researcher might measure how long students spend using an online learning platform. Qualitative research, in contrast, focuses on people's experiences and opinions. Researchers may conduct interviews to understand why students prefer certain learning methods. Both approaches have advantages and limitations. Combining them can provide a more comprehensive understanding of a research problem. However, researchers must select methods that are appropriate for their research objectives.",
+          "answer": "The lecture discusses two major research methods, quantitative and qualitative research. Quantitative research uses numerical data and statistical analysis, while qualitative research explores people's experiences through methods such as interviews. For example, researchers can measure students' usage of online platforms or investigate their learning preferences. Both methods have strengths and limitations, and combining them can provide a more comprehensive understanding of a research problem.",
+          "explanation": "对比两类研究、给出例子、说明结合的好处；内容、发音、流利度。避免逐字复述。"
+        }
+      ]
+    },
+    {
+      "type": "ASQ",
+      "title": "Answer Short Question",
+      "instructions": "播放一次，10秒内用一个或几个词回答；现行评分计入听力。",
+      "items": [
+        {
+          "prompt": "Listen and answer briefly.",
+          "script": "What instrument is used to measure temperature?",
+          "answer": "A thermometer.",
+          "explanation": "正确1分，错误0分；不必扩展长句。"
+        },
+        {
+          "prompt": "Listen and answer briefly.",
+          "script": "What do we call a person who studies the economy?",
+          "answer": "An economist.",
+          "explanation": "正确1分，错误0分；不必扩展长句。"
+        },
+        {
+          "prompt": "Listen and answer briefly.",
+          "script": "Which part of a research report presents its main findings at the end?",
+          "answer": "The conclusion.",
+          "explanation": "正确1分，错误0分；不必扩展长句。"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "title": "Academic Vocabulary & Collocations",
+      "instructions": "选择最合适的单词；辅助练习，非官方题型。",
+      "items": [
+        {
+          "prompt": "Researchers need to ___ reliable data before analysing their results.",
+          "choices": [
+            "collect",
+            "identify",
+            "evaluate",
+            "conclusion",
+            "method",
+            "regular"
+          ],
+          "answer": "collect — collect data（收集数据）",
+          "explanation": "English meaning: gather information\nExample: Researchers collect data from multiple sources."
+        },
+        {
+          "prompt": "The study aims to ___ a potential problem with the existing system.",
+          "choices": [
+            "collect",
+            "identify",
+            "evaluate",
+            "conclusion",
+            "method",
+            "regular"
+          ],
+          "answer": "identify — identify a problem（识别问题）",
+          "explanation": "English meaning: recognise an issue\nExample: The team must identify potential problems."
+        },
+        {
+          "prompt": "The project team must ___ the proposed solution against specific criteria.",
+          "choices": [
+            "collect",
+            "identify",
+            "evaluate",
+            "conclusion",
+            "method",
+            "regular"
+          ],
+          "answer": "evaluate — evaluate a solution（评估方案）",
+          "explanation": "English meaning: judge effectiveness\nExample: We need to evaluate the proposed solution."
+        },
+        {
+          "prompt": "The researchers drew a ___ based on their experimental findings.",
+          "choices": [
+            "collect",
+            "identify",
+            "evaluate",
+            "conclusion",
+            "method",
+            "regular"
+          ],
+          "answer": "conclusion — draw a conclusion（得出结论）",
+          "explanation": "English meaning: reach a finding\nExample: It is too early to draw a conclusion."
+        },
+        {
+          "prompt": "The study employed an effective ___ to investigate user behaviour.",
+          "choices": [
+            "collect",
+            "identify",
+            "evaluate",
+            "conclusion",
+            "method",
+            "regular"
+          ],
+          "answer": "method — employ a method（采用方法）",
+          "explanation": "English meaning: use an approach\nExample: The study employed a quantitative method."
+        },
+        {
+          "prompt": "The system requires ___ maintenance to remain reliable.",
+          "choices": [
+            "collect",
+            "identify",
+            "evaluate",
+            "conclusion",
+            "method",
+            "regular"
+          ],
+          "answer": "regular — regular maintenance（定期维护）",
+          "explanation": "English meaning: routine upkeep\nExample: Servers require regular maintenance."
+        }
+      ]
+    }
+  ],
+  "review": "collect data from multiple sources / draw a conclusion based on evidence"
+}

@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-26",
+  "title": "Day 5 · AI in Group Projects",
+  "topic": "人工智能在团队项目中的应用",
+  "difficulty": "中等入门",
+  "minutes": 19,
+  "goal": "首次加入SGD，区分三位说话人的观点、分歧和共识。",
+  "sections": [
+    {
+      "type": "WFD",
+      "title": "Write from Dictation",
+      "instructions": "每题播放一次，准确听写。每个正确且拼写准确的单词计1分（自评）。",
+      "items": [
+        {
+          "prompt": "Listen and type the sentence.",
+          "script": "The project requires effective communication between all team members.",
+          "answer": "The project requires effective communication between all team members.",
+          "explanation": "检查冠词、介词、拼写、复数词尾与单词顺序。"
+        },
+        {
+          "prompt": "Listen and type the sentence.",
+          "script": "Students must acknowledge the sources used in their assignments.",
+          "answer": "Students must acknowledge the sources used in their assignments.",
+          "explanation": "检查冠词、介词、拼写、复数词尾与单词顺序。"
+        },
+        {
+          "prompt": "Listen and type the sentence.",
+          "script": "The proposed solution should be tested under different conditions.",
+          "answer": "The proposed solution should be tested under different conditions.",
+          "explanation": "检查冠词、介词、拼写、复数词尾与单词顺序。"
+        }
+      ]
+    },
+    {
+      "type": "SGD",
+      "title": "Summarize Group Discussion",
+      "instructions": "听一次三人讨论，准备10秒，作答120秒。",
+      "items": [
+        {
+          "prompt": "Listen to three students discussing AI in a software development project and summarise their viewpoints and agreement.",
+          "script": "Emma: I think we should use artificial intelligence tools for our software development project. They could help us generate initial code, identify errors and complete routine tasks more quickly. We only have four weeks to finish the project.\n\nDaniel: I agree that these tools can save time, but I am concerned about reliability. Sometimes the generated code looks correct even though it contains serious errors. We still need to review and test everything ourselves.\n\nSophia: There is also the issue of academic integrity. We should check the university's guidelines before using artificial intelligence. We need to understand what is permitted and acknowledge our use of these tools appropriately.\n\nEmma: That's a fair point. We could use them primarily for brainstorming, debugging and documentation rather than allowing them to produce the entire project.\n\nDaniel: That sounds reasonable. We should also assign responsibility for reviewing every major component before integrating it into the final system.\n\nSophia: Agreed. Let's document how we use these tools and discuss our approach with the supervisor at our next meeting.",
+          "answer": "The discussion focuses on the use of artificial intelligence tools in a university software development project. Emma supports using these tools because they can help the team generate initial code, identify errors and complete routine tasks more efficiently, particularly given the limited project duration. Daniel agrees that artificial intelligence can improve productivity. However, he is concerned about the reliability of generated code and emphasises the importance of independent testing and review. Sophia raises concerns about academic integrity. She suggests checking university guidelines and properly acknowledging the use of artificial intelligence. Eventually, the three students agree to use these tools primarily for brainstorming, debugging and documentation. They also decide to review major software components, document their use of artificial intelligence and consult their supervisor. Overall, they recognise the benefits of artificial intelligence while emphasising responsible use and human oversight.",
+          "explanation": "覆盖三人观点、关系及共识：Emma效率，Daniel可靠性及测试，Sophia学术诚信；不要添加个人观点。使用同一系统朗读声音时，姓名有助区分说话人。"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "title": "Academic Vocabulary & Collocations",
+      "instructions": "选择最合适的单词；辅助练习，非官方题型。",
+      "items": [
+        {
+          "prompt": "The software must ___ with the university's security requirements.",
+          "choices": [
+            "comply",
+            "responsibility",
+            "detect",
+            "integrated",
+            "acknowledge",
+            "feasible",
+            "guidelines"
+          ],
+          "answer": "comply — comply with requirements（遵守要求）",
+          "explanation": "English meaning: follow requirements\nExample: All systems must comply with security requirements."
+        },
+        {
+          "prompt": "Every team member should take ___ for their assigned tasks.",
+          "choices": [
+            "comply",
+            "responsibility",
+            "detect",
+            "integrated",
+            "acknowledge",
+            "feasible",
+            "guidelines"
+          ],
+          "answer": "responsibility — take responsibility for（对……负责）",
+          "explanation": "English meaning: accept responsibility\nExample: Each developer should take responsibility for their work."
+        },
+        {
+          "prompt": "Developers need to ___ potential errors before deployment.",
+          "choices": [
+            "comply",
+            "responsibility",
+            "detect",
+            "integrated",
+            "acknowledge",
+            "feasible",
+            "guidelines"
+          ],
+          "answer": "detect — detect errors（检测错误）",
+          "explanation": "English meaning: discover errors\nExample: Automated testing helps detect errors early."
+        },
+        {
+          "prompt": "The new feature must be carefully ___ into the existing system.",
+          "choices": [
+            "comply",
+            "responsibility",
+            "detect",
+            "integrated",
+            "acknowledge",
+            "feasible",
+            "guidelines"
+          ],
+          "answer": "integrated — integrate into（集成到……）",
+          "explanation": "English meaning: combine with\nExample: The new module will be integrated into the existing application."
+        },
+        {
+          "prompt": "Researchers must properly ___ the sources of their information.",
+          "choices": [
+            "comply",
+            "responsibility",
+            "detect",
+            "integrated",
+            "acknowledge",
+            "feasible",
+            "guidelines"
+          ],
+          "answer": "acknowledge — acknowledge sources（注明来源）",
+          "explanation": "English meaning: give credit\nExample: Students must acknowledge their sources."
+        },
+        {
+          "prompt": "The proposed solution is technically ___ within the available budget.",
+          "choices": [
+            "comply",
+            "responsibility",
+            "detect",
+            "integrated",
+            "acknowledge",
+            "feasible",
+            "guidelines"
+          ],
+          "answer": "feasible — technically feasible（技术上可行）",
+          "explanation": "English meaning: technically possible\nExample: The proposed architecture is technically feasible."
+        },
+        {
+          "prompt": "The team should establish clear ___ for using artificial intelligence.",
+          "choices": [
+            "comply",
+            "responsibility",
+            "detect",
+            "integrated",
+            "acknowledge",
+            "feasible",
+            "guidelines"
+          ],
+          "answer": "guidelines — establish guidelines（制定指导规范）",
+          "explanation": "English meaning: set rules\nExample: Organisations should establish clear guidelines for data management."
+        }
+      ]
+    }
+  ],
+  "review": "raise concerns about / emphasise the importance of / reach an agreement"
+}

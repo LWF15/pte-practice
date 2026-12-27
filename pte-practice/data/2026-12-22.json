@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-22",
+  "title": "Day 1 · Academic Life & Technology",
+  "topic": "校园生活与科技",
+  "difficulty": "基础",
+  "minutes": 18,
+  "goal": "听辨关键词、冠词和复数，练习自然口语节奏。",
+  "sections": [
+    {
+      "type": "WFD",
+      "title": "Write from Dictation",
+      "instructions": "每题播放一次，准确听写。每个正确且拼写准确的单词计1分（自评）。",
+      "items": [
+        {
+          "prompt": "Listen and type the sentence.",
+          "script": "The university provides additional resources for international students.",
+          "answer": "The university provides additional resources for international students.",
+          "explanation": "检查冠词、介词、拼写、复数词尾与单词顺序。"
+        },
+        {
+          "prompt": "Listen and type the sentence.",
+          "script": "All research projects must follow the ethical guidelines.",
+          "answer": "All research projects must follow the ethical guidelines.",
+          "explanation": "检查冠词、介词、拼写、复数词尾与单词顺序。"
+        },
+        {
+          "prompt": "Listen and type the sentence.",
+          "script": "Students are encouraged to develop their critical thinking skills.",
+          "answer": "Students are encouraged to develop their critical thinking skills.",
+          "explanation": "检查冠词、介词、拼写、复数词尾与单词顺序。"
+        }
+      ]
+    },
+    {
+      "type": "RS",
+      "title": "Repeat Sentence",
+      "instructions": "每题播放一次，15秒内复述。",
+      "items": [
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "The lecture will focus on recent developments in artificial intelligence.",
+          "answer": "The lecture will focus on recent developments in artificial intelligence.",
+          "explanation": "建议意群：The lecture will focus on / recent developments / in artificial intelligence。内容、发音、流利度。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "You should review the relevant literature before conducting your research.",
+          "answer": "You should review the relevant literature before conducting your research.",
+          "explanation": "建议意群：You should review / the relevant literature / before conducting your research。内容、发音、流利度。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "The results of the experiment were consistent with our expectations.",
+          "answer": "The results of the experiment were consistent with our expectations.",
+          "explanation": "建议意群：The results of the experiment / were consistent with / our expectations。内容、发音、流利度。"
+        }
+      ]
+    },
+    {
+      "type": "RA",
+      "title": "Read Aloud",
+      "instructions": "准备30–40秒；自然朗读，保持稳定语速。",
+      "items": [
+        {
+          "prompt": "Digital technology has significantly changed the way students access information. Online learning platforms provide flexible opportunities for education and enable students to collaborate with others. However, effective learning still requires critical thinking, independent research and careful evaluation of information.",
+          "answer": "Digital technology / has significantly changed / the way students access information.\nOnline learning platforms / provide flexible opportunities for education / and enable students to collaborate with others.\nHowever, / effective learning still requires critical thinking, / independent research / and careful evaluation of information.",
+          "explanation": "意群边界不必刻意停顿；注意 changed 词尾、语速和清晰度。现行规范为口语评分。"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "title": "Academic Vocabulary & Collocations",
+      "instructions": "选择最合适的单词；辅助练习，非官方题型。",
+      "items": [
+        {
+          "prompt": "Researchers must ___ further experiments to verify their findings.",
+          "choices": [
+            "conduct",
+            "relevant",
+            "significant",
+            "access",
+            "evaluate",
+            "consistent"
+          ],
+          "answer": "conduct — conduct research（开展研究）",
+          "explanation": "English meaning: do research\nExample: We need to conduct research before proposing a solution."
+        },
+        {
+          "prompt": "Students should consult ___ literature before writing an essay.",
+          "choices": [
+            "conduct",
+            "relevant",
+            "significant",
+            "access",
+            "evaluate",
+            "consistent"
+          ],
+          "answer": "relevant — relevant literature（相关文献）",
+          "explanation": "English meaning: related literature\nExample: The report reviews the relevant literature."
+        },
+        {
+          "prompt": "The new system resulted in a ___ improvement in performance.",
+          "choices": [
+            "conduct",
+            "relevant",
+            "significant",
+            "access",
+            "evaluate",
+            "consistent"
+          ],
+          "answer": "significant — significant improvement（显著改善）",
+          "explanation": "English meaning: important improvement\nExample: The updated algorithm achieved a significant improvement."
+        },
+        {
+          "prompt": "University students can ___ academic databases online.",
+          "choices": [
+            "conduct",
+            "relevant",
+            "significant",
+            "access",
+            "evaluate",
+            "consistent"
+          ],
+          "answer": "access — access information（获取信息）",
+          "explanation": "English meaning: obtain information\nExample: Researchers can access information online."
+        },
+        {
+          "prompt": "It is necessary to ___ the reliability of information.",
+          "choices": [
+            "conduct",
+            "relevant",
+            "significant",
+            "access",
+            "evaluate",
+            "consistent"
+          ],
+          "answer": "evaluate — evaluate evidence（评估证据）",
+          "explanation": "English meaning: judge evidence\nExample: It is essential to evaluate evidence objectively."
+        },
+        {
+          "prompt": "The latest findings are ___ with previous studies.",
+          "choices": [
+            "conduct",
+            "relevant",
+            "significant",
+            "access",
+            "evaluate",
+            "consistent"
+          ],
+          "answer": "consistent — consistent with（与……一致）",
+          "explanation": "English meaning: in agreement\nExample: The experimental results are consistent with previous findings."
+        }
+      ]
+    }
+  ],
+  "review": "conduct research / collect data / draw conclusions"
+}

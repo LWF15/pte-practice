@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-23",
+  "title": "Day 2 · Environmental Sustainability",
+  "topic": "环境可持续性",
+  "difficulty": "基础进阶",
+  "minutes": 18,
+  "goal": "识别连续语音中的单词及固定搭配，并自然回应校园情景。",
+  "sections": [
+    {
+      "type": "FIB",
+      "title": "Listening Fill in the Blanks",
+      "instructions": "浏览7秒，播放一次，填写五个缺失词。",
+      "items": [
+        {
+          "prompt": "Universities are increasingly looking for ways to reduce their environmental ___ (1). One effective approach is to encourage students to use public transport instead of private vehicles. Improving energy ___ (2) in campus buildings can also reduce operating costs. In addition, recycling programmes help institutions manage ___ (3) more effectively. Although these initiatives require initial ___ (4), they can provide considerable benefits over time. Their success depends on active ___ (5) from both students and university staff.",
+          "script": "Universities are increasingly looking for ways to reduce their environmental impact. One effective approach is to encourage students to use public transport instead of private vehicles. Improving energy efficiency in campus buildings can also reduce operating costs. In addition, recycling programmes help institutions manage waste more effectively. Although these initiatives require initial investment, they can provide considerable benefits over time. Their success depends on active participation from both students and university staff.",
+          "answer": "1. impact\n2. efficiency\n3. waste\n4. investment\n5. participation",
+          "explanation": "每个拼写正确的词计1分。注意 efficiency / efficient 及 participation / participate 的词性。"
+        }
+      ]
+    },
+    {
+      "type": "RS",
+      "title": "Repeat Sentence",
+      "instructions": "每题播放一次，15秒内复述。",
+      "items": [
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "The university has introduced several measures to reduce energy consumption.",
+          "answer": "The university has introduced several measures to reduce energy consumption.",
+          "explanation": "建议意群：The university / has introduced several measures / to reduce energy consumption。内容、发音、流利度。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "Public transport plays an important role in sustainable urban development.",
+          "answer": "Public transport plays an important role in sustainable urban development.",
+          "explanation": "建议意群：Public transport / plays an important role / in sustainable urban development。内容、发音、流利度。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "Further research is needed to understand the long-term effects of climate change.",
+          "answer": "Further research is needed to understand the long-term effects of climate change.",
+          "explanation": "建议意群：Further research is needed / to understand / the long-term effects of climate change。内容、发音、流利度。"
+        }
+      ]
+    },
+    {
+      "type": "RTS",
+      "title": "Respond to a Situation",
+      "instructions": "准备10秒，作答40秒。直接向工作人员说话。",
+      "items": [
+        {
+          "prompt": "Your university library is too noisy, and you are finding it difficult to prepare for an upcoming examination. You would like a member of staff to help you find a quieter study area. What would you say to the staff member?",
+          "answer": "Excuse me, could you please help me find a quieter place to study? I have an important examination coming up, but I am finding it difficult to concentrate because of the noise in this area. Is there a designated quiet study zone or an available individual study room in the library? I would really appreciate your help. Thank you.",
+          "explanation": "说明问题、原因，提出可行请求，礼貌自然；内容、发音、流利度。"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "title": "Academic Vocabulary & Collocations",
+      "instructions": "选择最合适的单词；辅助练习，非官方题型。",
+      "items": [
+        {
+          "prompt": "The government plans to ___ stricter environmental regulations.",
+          "choices": [
+            "implement",
+            "reduce",
+            "assess",
+            "efficiency",
+            "participate",
+            "alternative"
+          ],
+          "answer": "implement — implement regulations（实施法规）",
+          "explanation": "English meaning: put into effect\nExample: The organisation will implement regulations to protect sensitive data."
+        },
+        {
+          "prompt": "Students should ___ waste by using reusable containers.",
+          "choices": [
+            "implement",
+            "reduce",
+            "assess",
+            "efficiency",
+            "participate",
+            "alternative"
+          ],
+          "answer": "reduce — reduce waste（减少浪费）",
+          "explanation": "English meaning: decrease waste\nExample: Cloud computing can help businesses reduce waste."
+        },
+        {
+          "prompt": "Researchers must ___ the long-term consequences of this policy.",
+          "choices": [
+            "implement",
+            "reduce",
+            "assess",
+            "efficiency",
+            "participate",
+            "alternative"
+          ],
+          "answer": "assess — assess consequences（评估后果）",
+          "explanation": "English meaning: judge effects\nExample: Developers should assess the consequences of system failures."
+        },
+        {
+          "prompt": "The project aims to improve energy ___.",
+          "choices": [
+            "implement",
+            "reduce",
+            "assess",
+            "efficiency",
+            "participate",
+            "alternative"
+          ],
+          "answer": "efficiency — improve efficiency（提高效率）",
+          "explanation": "English meaning: increase efficiency\nExample: Automation can improve efficiency."
+        },
+        {
+          "prompt": "University students are encouraged to ___ in community activities.",
+          "choices": [
+            "implement",
+            "reduce",
+            "assess",
+            "efficiency",
+            "participate",
+            "alternative"
+          ],
+          "answer": "participate — participate in activities（参与活动）",
+          "explanation": "English meaning: take part\nExample: Students are encouraged to participate in research activities."
+        },
+        {
+          "prompt": "Public transport can provide a practical ___ to driving.",
+          "choices": [
+            "implement",
+            "reduce",
+            "assess",
+            "efficiency",
+            "participate",
+            "alternative"
+          ],
+          "answer": "alternative — an alternative to（替代方案）",
+          "explanation": "English meaning: another option\nExample: Open-source software offers an alternative to commercial products."
+        }
+      ]
+    }
+  ],
+  "review": "reduce energy consumption / plays an important role in / the long-term effects of"
+}

@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-25",
+  "title": "Day 4 · Community and Society",
+  "topic": "社区与社会",
+  "difficulty": "基础进阶",
+  "minutes": 20,
+  "goal": "区分主旨与细节，练习图表描述及意群记忆。",
+  "sections": [
+    {
+      "type": "MC",
+      "title": "Listening Multiple Choice",
+      "instructions": "播放一次，选择最准确的主旨。",
+      "items": [
+        {
+          "prompt": "What is the main point of the recording?",
+          "script": "Community libraries have changed considerably over the past decade. Although borrowing books remains an important service, many libraries now provide access to computers, language classes and employment support. These services can be particularly valuable for people who lack reliable internet access at home. Libraries also offer opportunities for residents to meet and exchange ideas. Rather than becoming less relevant in the digital age, many libraries are adapting their services to meet the changing needs of local communities.",
+          "choices": [
+            "A. Libraries should replace printed books with digital resources.",
+            "B. Libraries are adapting their services to changing community needs.",
+            "C. Libraries primarily exist to provide employment opportunities.",
+            "D. Digital technology has made libraries less useful."
+          ],
+          "answer": "B. Libraries are adapting their services to changing community needs.",
+          "explanation": "A未提及取代，C把细节误作主旨，D与结论相反。"
+        }
+      ]
+    },
+    {
+      "type": "WFD",
+      "title": "Write from Dictation",
+      "instructions": "每题播放一次，准确听写。每个正确且拼写准确的单词计1分（自评）。",
+      "items": [
+        {
+          "prompt": "Listen and type the sentence.",
+          "script": "Local communities can benefit from improved access to educational resources.",
+          "answer": "Local communities can benefit from improved access to educational resources.",
+          "explanation": "检查冠词、介词、拼写、复数词尾与单词顺序。"
+        },
+        {
+          "prompt": "Listen and type the sentence.",
+          "script": "The success of these initiatives depends on cooperation between different organisations.",
+          "answer": "The success of these initiatives depends on cooperation between different organisations.",
+          "explanation": "检查冠词、介词、拼写、复数词尾与单词顺序。"
+        }
+      ]
+    },
+    {
+      "type": "DI",
+      "title": "Describe Image",
+      "instructions": "准备25秒，作答40秒。",
+      "items": [
+        {
+          "prompt": "Reasons for Visiting a Community Library — Percentage of survey respondents (original simulated data).",
+          "chart": [
+            {
+              "label": "Borrow books",
+              "value": 40
+            },
+            {
+              "label": "Study",
+              "value": 30
+            },
+            {
+              "label": "Internet access",
+              "value": 20
+            },
+            {
+              "label": "Community events",
+              "value": 10
+            }
+          ],
+          "answer": "The bar chart illustrates the main reasons why people visit a community library. Borrowing books is the most common reason, accounting for 40 percent of respondents, followed by studying at 30 percent. Internet access represents 20 percent, while community events have the lowest proportion at just 10 percent. Overall, traditional library services remain the most popular, although digital access and community activities also play a role.",
+          "explanation": "准确描述主要数据和比较；不要虚构时间趋势。"
+        }
+      ]
+    },
+    {
+      "type": "RS",
+      "title": "Repeat Sentence",
+      "instructions": "每题播放一次，15秒内复述。",
+      "items": [
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "Access to public services can significantly improve the quality of life.",
+          "answer": "Access to public services can significantly improve the quality of life.",
+          "explanation": "建议意群：Access to public services / can significantly improve / the quality of life。内容、发音、流利度。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence.",
+          "script": "Local authorities are responsible for providing essential services to residents.",
+          "answer": "Local authorities are responsible for providing essential services to residents.",
+          "explanation": "建议意群：Local authorities / are responsible for / providing essential services to residents。内容、发音、流利度。"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "title": "Academic Vocabulary & Collocations",
+      "instructions": "选择最合适的单词；辅助练习，非官方题型。",
+      "items": [
+        {
+          "prompt": "The new programme aims to ___ social inequality.",
+          "choices": [
+            "address",
+            "allocate",
+            "accessible",
+            "expand",
+            "mutual",
+            "impact"
+          ],
+          "answer": "address — address inequality（应对不平等）",
+          "explanation": "English meaning: deal with inequality\nExample: The policy aims to address inequality in education."
+        },
+        {
+          "prompt": "Local authorities must ___ sufficient resources to essential services.",
+          "choices": [
+            "address",
+            "allocate",
+            "accessible",
+            "expand",
+            "mutual",
+            "impact"
+          ],
+          "answer": "allocate — allocate resources（分配资源）",
+          "explanation": "English meaning: assign resources\nExample: Project managers must allocate resources efficiently."
+        },
+        {
+          "prompt": "Public libraries make educational resources more ___ to residents.",
+          "choices": [
+            "address",
+            "allocate",
+            "accessible",
+            "expand",
+            "mutual",
+            "impact"
+          ],
+          "answer": "accessible — accessible services（易于获得的服务）",
+          "explanation": "English meaning: easy to access\nExample: Websites should provide accessible services."
+        },
+        {
+          "prompt": "The organisation plans to ___ its services to meet increasing demand.",
+          "choices": [
+            "address",
+            "allocate",
+            "accessible",
+            "expand",
+            "mutual",
+            "impact"
+          ],
+          "answer": "expand — expand services（扩展服务）",
+          "explanation": "English meaning: increase availability\nExample: The company intends to expand its services."
+        },
+        {
+          "prompt": "The project encourages ___ cooperation between community organisations.",
+          "choices": [
+            "address",
+            "allocate",
+            "accessible",
+            "expand",
+            "mutual",
+            "impact"
+          ],
+          "answer": "mutual — mutual cooperation（相互合作）",
+          "explanation": "English meaning: working together\nExample: The project requires mutual cooperation between teams."
+        },
+        {
+          "prompt": "These measures could have a positive ___ on local communities.",
+          "choices": [
+            "address",
+            "allocate",
+            "accessible",
+            "expand",
+            "mutual",
+            "impact"
+          ],
+          "answer": "impact — positive impact（积极影响）",
+          "explanation": "English meaning: beneficial effect\nExample: Technology can have a positive impact on productivity."
+        }
+      ]
+    }
+  ],
+  "review": "account for 40 percent / the highest proportion / meet the changing needs of"
+}

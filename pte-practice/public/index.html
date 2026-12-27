@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN">
+    <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>PTE Practice · 练习档案</title>
+    <link rel="stylesheet" href="/style.css"></head>
+<body>
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brandmark">P</div>
+            <div><strong>PTE Practice</strong>
+                <small>ACADEMIC STUDY LOG</small>
+            </div>
+        </div>
+            <div class="sidehead">我的练习 <span id="dayCount">0</span></div>
+            <input id="search" type="search" placeholder="搜索日期、主题…" aria-label="搜索练习">
+            <nav id="days"></nav>
+            <div class="sidebottom"><button id="importBtn" class="outline">＋ 导入练习 JSON</button><input type="file" id="importFile" accept=".json,application/json" hidden><small id="status">正在连接本地档案…</small>
+            </div>
+        </aside>
+            <main>
+                <header>
+                <div><div class="crumb">学习空间 <span>/</span> 每日练习</div>
+                <h1 id="heading">每日 PTE 练习</h1></div><button id="refresh" class="outline">刷新档案</button>
+            </header>
+                <section id="dashboard" class="stats"></section>
+                <div id="content"></div>
+                <footer>原创模拟练习 · 自评仅用于学习记录，不代表 Pearson 官方成绩</footer>
+            </main>
+            <script type="module" src="/app.js">
+
+            </script>
+            </body>
+            </html>
