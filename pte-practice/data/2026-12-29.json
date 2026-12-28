@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-29",
+  "title": "Day 8 · Experimental Design & Software Performance",
+  "topic": "研究方法：实验设计与软件性能测试",
+  "difficulty": "中等（第2周：同义改写与情境表达）",
+  "minutes": 18,
+  "goal": "听懂转折后的核心观点，准确保留句子功能词及词尾，并在40秒内向研究伙伴提出具体、礼貌的请求。",
+  "sections": [
+    {
+      "type": "WFD",
+      "title": "Write from Dictation",
+      "instructions": "3分钟；每题只听一次，按原词序完整输入。每题约45–60秒为训练建议，并非官方单题限时。",
+      "items": [
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "The experimental results were compared with those obtained under controlled conditions.",
+          "answer": "The experimental results were compared with those obtained under controlled conditions.",
+          "explanation": "自评：每个正确且拼写无误的原词1分，共11词；官方考查听力与写作。意群：The experimental results / were compared with those obtained / under controlled conditions. 注意 were（被动语态）、those 指代 results，results 和 conditions 的复数；不要把 with 写成 to。"
+        },
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "A larger sample may be required before any reliable conclusions can be drawn.",
+          "answer": "A larger sample may be required before any reliable conclusions can be drawn.",
+          "explanation": "自评：每个正确且拼写无误的原词1分，共13词。意群：A larger sample / may be required / before any reliable conclusions can be drawn. 注意 larger 的比较级、两处 be、any 和 conclusions；不要把 drawn 写成 draw。"
+        }
+      ]
+    },
+    {
+      "type": "MC",
+      "title": "Listening: Multiple Choice, Single Answer",
+      "instructions": "3分钟；先用5秒浏览题目和选项。录音约40秒，只听一次，选择一个答案；答题后保留时间进行复盘。",
+      "items": [
+        {
+          "prompt": "What is the speaker's main recommendation for evaluating software performance?",
+          "choices": [
+            "A. Choose the computer with the fastest processor.",
+            "B. Use a consistent test environment and repeat measurements.",
+            "C. Test only the tasks that take the longest to complete.",
+            "D. Report the fastest result from each set of trials."
+          ],
+          "script": "When comparing two versions of a software application, researchers often measure how quickly each version completes a task. However, a single measurement can be misleading. Background processes, memory usage and network activity may all affect the result, even when the application itself has not changed. To make a fair comparison, researchers should keep the hardware and test data the same, and run each version several times. They should then report a typical result, together with some indication of variation, rather than selecting the fastest measurement.",
+          "answer": "B. Use a consistent test environment and repeat measurements.",
+          "explanation": "官方仅计入听力，正确为1，错误或未答为0。B 是 keep the hardware and test data the same + run each version several times 的同义改写。A 把控制硬件误解为购买最快设备；C 文中没有要求只测最慢的任务；D 与 rather than selecting the fastest measurement 相反。注意 however 和 rather than 后的信息。"
+        }
+      ]
+    },
+    {
+      "type": "RTS",
+      "title": "Respond to a Situation",
+      "instructions": "5分钟；每题阅读并听情境一次，录音结束后准备10秒，口头作答40秒。用手机录音，面向情境中的对象直接说话；剩余时间回听两题。",
+      "items": [
+        {
+          "prompt": "You need to run experiments on a university computer, but another research group has booked it for the whole afternoon. Your results are due tomorrow morning. Ask the laboratory technician whether another machine with similar specifications is available and explain why you need it. What would you say to the technician?",
+          "script": "You need to run experiments on a university computer, but another research group has booked it for the whole afternoon. Your results are due tomorrow morning. Ask the laboratory technician whether another machine with similar specifications is available and explain why you need it. What would you say to the technician?",
+          "answer": "Hi, I was planning to run some experiments this afternoon, but I understand that the computer has already been booked by another research group. My results are due tomorrow morning, so I need to finish the tests today. Is there another machine with similar specifications that I could use? I'd really appreciate it if you could help me find one.",
+          "explanation": "官方看内容、发音、口语流利度，仅计入口语。训练内容自评4点：说明原电脑下午已被预订；结果明早截止；询问配置相近的另一台机器；礼貌说明需要帮助。常见错误：误说截止时间为明晚，或只要求任意电脑。对技术员用礼貌请求，similar specifications 保留关键条件；不要只复述题面。"
+        },
+        {
+          "prompt": "A teammate has sent you a spreadsheet containing experimental results, but several entries are missing their measurement units. You need the complete information before preparing a report on Friday. Ask your teammate to check the missing entries and send you the revised spreadsheet. What would you say?",
+          "script": "A teammate has sent you a spreadsheet containing experimental results, but several entries are missing their measurement units. You need the complete information before preparing a report on Friday. Ask your teammate to check the missing entries and send you the revised spreadsheet. What would you say?",
+          "answer": "Hey, thanks for sending me the spreadsheet. I noticed that some of the results are missing their measurement units. I need the complete data before I prepare our report on Friday, otherwise I might interpret the measurements incorrectly. Could you check those entries and send me an updated version before Friday? Let me know if you need me to point out which rows are affected.",
+          "explanation": "内容自评4点：感谢/说明收到表格；指出缺少计量单位；交代周五报告前需要完整信息；请队友检查并发送修订表格。常见错误：把 units 说成 missing results，或只请求补表而不要求重新发送。对同学用自然、合作式语气，注意 units 和 entries 的复数。"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "title": "Academic Vocabulary & Collocations",
+      "instructions": "5分钟；从词库中选词填空，每词使用一次。先独立填写，再学习释义、例句。这是辅助词汇练习，非官方独立题型。",
+      "items": [
+        {
+          "prompt": "Before launching the full investigation, the team decided to ___ a pilot study.",
+          "choices": [
+            "replicate",
+            "account",
+            "draw",
+            "control",
+            "conduct",
+            "minimise"
+          ],
+          "answer": "conduct — conduct a pilot study — carry out a small preliminary investigation; 开展预试验（复习 conduct 搭配）",
+          "explanation": "Example: We conducted a pilot study to identify problems with the questionnaire. conduct a study 比 do a study 更正式；pilot 表示初步试验。"
+        },
+        {
+          "prompt": "To ensure a fair comparison, researchers should ___ variables that are not being investigated.",
+          "choices": [
+            "replicate",
+            "account",
+            "draw",
+            "control",
+            "conduct",
+            "minimise"
+          ],
+          "answer": "control — control variables — keep relevant factors constant or manage their influence; 控制变量",
+          "explanation": "Example: Researchers controlled the room temperature during each trial. variable 是变量，vary 是动词。"
+        },
+        {
+          "prompt": "The second laboratory attempted to ___ the original findings by following the same procedure.",
+          "choices": [
+            "replicate",
+            "account",
+            "draw",
+            "control",
+            "conduct",
+            "minimise"
+          ],
+          "answer": "replicate — replicate findings — obtain comparable results by repeating a study; 重现研究结果",
+          "explanation": "Example: Independent researchers replicated the findings using a larger sample. replicate an experiment 也常见；不是简单复制数据。"
+        },
+        {
+          "prompt": "Researchers should not ___ conclusions from a single measurement.",
+          "choices": [
+            "replicate",
+            "account",
+            "draw",
+            "control",
+            "conduct",
+            "minimise"
+          ],
+          "answer": "draw — draw conclusions — reach judgments on the basis of evidence; 得出结论（间隔复习）",
+          "explanation": "Example: It is difficult to draw firm conclusions from limited evidence. draw a conclusion / draw conclusions，常接 from。"
+        },
+        {
+          "prompt": "Random assignment of participants can help ___ selection bias.",
+          "choices": [
+            "replicate",
+            "account",
+            "draw",
+            "control",
+            "conduct",
+            "minimise"
+          ],
+          "answer": "minimise — minimise bias — reduce systematic distortion as much as possible; 尽量减少偏差",
+          "explanation": "Example: The survey was designed to minimise response bias. 澳洲英语常用 minimise；不等同于完全消除偏差。"
+        },
+        {
+          "prompt": "The statistical model needs to ___ for differences in hardware performance.",
+          "choices": [
+            "replicate",
+            "account",
+            "draw",
+            "control",
+            "conduct",
+            "minimise"
+          ],
+          "answer": "account — account for differences — take differences into consideration when explaining or analysing something; 将差异纳入考虑",
+          "explanation": "Example: The analysis accounted for differences in participants' ages. 固定搭配 account for，注意不是 account of。"
+        }
+      ]
+    }
+  ],
+  "review": "2分钟：标出听写中漏掉的 were、be、any 等功能词或复数；回听情境回答，检查是否明确对象、问题、截止时间和行动请求。用 conduct a pilot study 和 draw conclusions 各造一个与你的CS研究相关的句子。自评仅作训练反馈，不是官方PTE预测成绩。"
+}
