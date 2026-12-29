@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-30",
+  "title": "Day 9 · Campus Learning & Academic Feedback",
+  "topic": "校园学习与学术反馈（意群专项第1周·第1天）",
+  "difficulty": "专项基础：9–11词，2–3个意群（预设难度，非真实成绩判断）",
+  "minutes": 18,
+  "goal": "听完一句话后保留2–3个完整意群，准确复现原词、词序、助动词、冠词和复数词尾。",
+  "sections": [
+    {
+      "type": "RS",
+      "title": "Repeat Sentence · Chunk Memory",
+      "instructions": "4分钟；首次每句只听一次，立刻口头复述，15秒内完成，录音一次。不要看原文或提前练读；完成全部听力题后，再用意群解析复盘。",
+      "items": [
+        {
+          "prompt": "Listen and repeat the sentence exactly as you hear it.",
+          "script": "The lecturer provided detailed feedback on our project proposal.",
+          "answer": "The lecturer provided detailed feedback on our project proposal.",
+          "explanation": "9词，自评原词顺序匹配 __/9。意群：The lecturer / provided detailed feedback / on our project proposal。作用：主语 / 动作与对象 / 反馈的主题。注意 provided 的过去式以及 feedback 在此不可数；介词 on、物主限定词 our 不可漏。复盘时先分意群慢速跟读，再合并复述，最后遮住原文听一次并复述。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence exactly as you hear it.",
+          "script": "Students can discuss their ideas with tutors during weekly consultations.",
+          "answer": "Students can discuss their ideas with tutors during weekly consultations.",
+          "explanation": "10词，自评原词顺序匹配 __/10。意群：Students / can discuss their ideas with tutors / during weekly consultations。作用：主语 / 能做的事及对象 / 时间。注意 can 常弱读，their、with、during 不要漏；ideas、tutors、consultations 都是复数。复盘时先分意群慢速跟读，再合并复述，最后遮住原文听一次并复述。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence exactly as you hear it.",
+          "script": "Our group will revise the draft before the final submission deadline.",
+          "answer": "Our group will revise the draft before the final submission deadline.",
+          "explanation": "11词，自评原词顺序匹配 __/11。意群：Our group / will revise the draft / before the final submission deadline。作用：主语 / 计划动作 / 截止时间。注意 will、两处 the，以及 submission deadline 的原词序；不要把 revise 改成 edit。复盘时先分意群慢速跟读，再合并复述，最后遮住原文听一次并复述。"
+        }
+      ]
+    },
+    {
+      "type": "WFD",
+      "title": "Write from Dictation · Chunk Memory",
+      "instructions": "5分钟；每句只听一次，听完后直接输入完整原句。每题建议45–60秒（训练限时，非官方独立题目限时）。保留原词、词序及拼写，不用同义替换。",
+      "items": [
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "Each student must submit a reflection after the seminar.",
+          "answer": "Each student must submit a reflection after the seminar.",
+          "explanation": "9词，自评原词顺序匹配 __/9。意群：Each student / must submit a reflection / after the seminar。作用：主语 / 必须完成的任务 / 时间。Each 后用 student 单数；must、a、the 容易遗漏；reflection 注意拼写。复盘时先分意群慢速跟读，再合并复述，最后遮住原文听一次重新听写。"
+        },
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "The assessment criteria are available on the online learning platform.",
+          "answer": "The assessment criteria are available on the online learning platform.",
+          "explanation": "10词，自评原词顺序匹配 __/10。意群：The assessment criteria / are available / on the online learning platform。作用：主语 / 状态 / 位置。criteria 是 criterion 的复数，应用 are；注意两处 the 与介词 on，不要写成 in；assessment 及 available 注意拼写。复盘时先分意群慢速跟读，再合并复述，最后遮住原文听一次重新听写。"
+        },
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "Clear instructions help students avoid common mistakes in their written assignments.",
+          "answer": "Clear instructions help students avoid common mistakes in their written assignments.",
+          "explanation": "11词，自评原词顺序匹配 __/11。意群：Clear instructions / help students avoid common mistakes / in their written assignments。作用：主语 / 动作与结果 / 应用场景。注意 instructions、students、mistakes、assignments 的复数词尾；help students avoid 中没有 to；不要漏 in their。复盘时先分意群慢速跟读，再合并复述，最后遮住原文听一次重新听写。"
+        }
+      ]
+    },
+    {
+      "type": "ASQ",
+      "title": "Answer Short Question",
+      "instructions": "2分钟；每题只听一次，录音结束后立即用一个或几个英文单词作答，10秒内完成。该题采用口头作答形式，但官方仅计入听力成绩；答案正确或错误，不额外奖励长句。",
+      "items": [
+        {
+          "prompt": "Listen to the question and give a short answer.",
+          "script": "What do we call a brief version of a longer text that includes its main ideas?",
+          "answer": "A summary. / Summary.",
+          "explanation": "听懂 brief version 与 main ideas 即可锁定 summary。不要回答 introduction（引言）或 full report（完整报告）；只需简短准确的答案，自评1或0。"
+        },
+        {
+          "prompt": "Listen to the question and give a short answer.",
+          "script": "Which punctuation mark is placed at the end of a direct question?",
+          "answer": "A question mark. / Question mark.",
+          "explanation": "关键词：punctuation mark、end、direct question。不要回答 full stop（句号）或 quotation marks（引号）。自评1或0，无需解释语法规则。"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "title": "Academic Vocabulary & Collocations",
+      "instructions": "5分钟；独立选词填空，每词用一次。答案区学习中英文释义、搭配及例句。此部分是辅助练习，不是PTE官方独立题型。",
+      "items": [
+        {
+          "prompt": "Tutors often provide useful ___ on students' academic writing.",
+          "choices": [
+            "criteria",
+            "meet",
+            "feedback",
+            "draw",
+            "revise",
+            "seek"
+          ],
+          "answer": "feedback — provide feedback — give comments or suggestions intended to improve performance; 提供反馈、改进意见",
+          "explanation": "Example: My supervisor provided feedback on the structure of my report. feedback 通常不可数，不写 feedbacks；provide feedback on something。"
+        },
+        {
+          "prompt": "I need to ___ my draft after receiving the lecturer's comments.",
+          "choices": [
+            "criteria",
+            "meet",
+            "feedback",
+            "draw",
+            "revise",
+            "seek"
+          ],
+          "answer": "revise — revise a draft — change and improve an initial version; 修改初稿",
+          "explanation": "Example: We revised the draft to make the argument clearer. revise 可指修改，也可指复习；此处是修改。"
+        },
+        {
+          "prompt": "The team worked efficiently to ___ the submission deadline.",
+          "choices": [
+            "criteria",
+            "meet",
+            "feedback",
+            "draw",
+            "revise",
+            "seek"
+          ],
+          "answer": "meet — meet a deadline — complete something by the required date or time; 按时完成、赶上截止日期",
+          "explanation": "Example: We divided the tasks carefully to meet the deadline. 错过截止日期用 miss a deadline。"
+        },
+        {
+          "prompt": "Students should read the assessment ___ before starting the assignment.",
+          "choices": [
+            "criteria",
+            "meet",
+            "feedback",
+            "draw",
+            "revise",
+            "seek"
+          ],
+          "answer": "criteria — assessment criteria — standards used to judge the quality of work; 评估标准",
+          "explanation": "Example: The assessment criteria include clarity, accuracy and originality. criterion 单数，criteria 复数。"
+        },
+        {
+          "prompt": "If the instructions are unclear, you should ___ clarification from your tutor.",
+          "choices": [
+            "criteria",
+            "meet",
+            "feedback",
+            "draw",
+            "revise",
+            "seek"
+          ],
+          "answer": "seek — seek clarification — ask for a clearer explanation; 请求澄清",
+          "explanation": "Example: She sought clarification about the marking requirements. seek 的过去式是 sought；搭配 seek clarification from someone。"
+        },
+        {
+          "prompt": "It is important to ___ conclusions from relevant evidence rather than personal assumptions.",
+          "choices": [
+            "criteria",
+            "meet",
+            "feedback",
+            "draw",
+            "revise",
+            "seek"
+          ],
+          "answer": "draw — draw conclusions — form judgments based on evidence; 得出结论（昨日间隔复习）",
+          "explanation": "Example: The students drew conclusions from their survey data. draw conclusions from evidence；draw 的过去式 drew，过去分词 drawn。"
+        }
+      ]
+    }
+  ],
+  "review": "2分钟：记录首次RS与WFD原词顺序匹配正确数/60（各30词；此为自评，不是官方分数），并分别统计遗漏的意群数量、功能词错误数和词尾错误数。如果连续两次约85%（51/60）再考虑升难度；没有你的真实作答反馈，当前为预设训练难度。复盘只挑最容易漏词的两句：慢速分意群跟读→合并自然朗读→遮住原文重新完成；RS回听时另检查发音、流利度。"
+}
