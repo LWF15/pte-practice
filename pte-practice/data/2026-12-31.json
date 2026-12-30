@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-31",
+  "title": "Day 10 · Water Conservation & Resource Management",
+  "topic": "节水与资源管理（意群专项第1周·第2天）",
+  "difficulty": "专项基础：9–11词，2–3个意群（预设难度，非真实成绩判断）",
+  "minutes": 19,
+  "goal": "在自然语速下记住2–3个意群，按原词序复述或听写，尤其保留介词、助动词和复数、第三人称单数词尾。",
+  "sections": [
+    {
+      "type": "RS",
+      "title": "Repeat Sentence · Chunk Memory",
+      "instructions": "4分钟；每句首次只听一次，立即口头复述，15秒内完成，录音一次。先完成所有听力题，再看原文及意群解析。官方计入听力与口语，关注内容（正确词序列）、发音和流利度。",
+      "items": [
+        {
+          "prompt": "Listen and repeat the sentence exactly as you hear it.",
+          "script": "The council monitors water consumption in all public buildings.",
+          "answer": "The council monitors water consumption in all public buildings.",
+          "explanation": "9词，自评原词顺序匹配 __/9。意群：The council / monitors water consumption / in all public buildings。作用：主语 / 动作与对象 / 范围。注意 The、monitors 的第三人称单数词尾、in all 的连读和 buildings 的复数。复盘：分意群慢速跟读→合并自然复述→遮住原文，重新听一次并复述。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence exactly as you hear it.",
+          "script": "Local households can save water by repairing leaks at home.",
+          "answer": "Local households can save water by repairing leaks at home.",
+          "explanation": "10词，自评原词顺序匹配 __/10。意群：Local households / can save water / by repairing leaks at home。作用：主语 / 能达到的目的 / 实现方式。households、leaks 均为复数；can 常弱读，by 后接 repairing，不要漏 at。复盘：分意群慢速跟读→合并自然复述→遮住原文，重新听一次并复述。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence exactly as you hear it.",
+          "script": "Several schools collect rainwater for use in their gardens during summer.",
+          "answer": "Several schools collect rainwater for use in their gardens during summer.",
+          "explanation": "11词，自评原词顺序匹配 __/11。意群：Several schools collect rainwater / for use in their gardens / during summer。作用：主干 / 用途 / 时间。Several 后 schools 用复数；rainwater 通常不可数；注意 for use in、their 和 during，不要把 for 改成 to。复盘：分意群慢速跟读→合并自然复述→遮住原文，重新听一次并复述。"
+        }
+      ]
+    },
+    {
+      "type": "WFD",
+      "title": "Write from Dictation · Chunk Memory",
+      "instructions": "5分钟；每句只听一次，听完直接输入原句。每题建议45–60秒（训练限时，并非官方单题限时）。保持原词序，最后检查拼写和词尾。官方计入听力与写作，按正确拼写的原词计部分分。",
+      "items": [
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "The new policy encourages residents to conserve drinking water.",
+          "answer": "The new policy encourages residents to conserve drinking water.",
+          "explanation": "9词，自评原词顺序匹配 __/9。意群：The new policy / encourages residents / to conserve drinking water。作用：主语 / 鼓励的对象 / 鼓励做的事。注意 The、encourages 的词尾、residents 的复数、to；conserve 不要写成 conservation。复盘：分意群慢速跟读→合并自然复述→遮住原文，重新听一次并听写。"
+        },
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "Water supplies often decline during long periods of dry weather.",
+          "answer": "Water supplies often decline during long periods of dry weather.",
+          "explanation": "10词，自评原词顺序匹配 __/10。意群：Water supplies / often decline / during long periods of dry weather。作用：主语 / 频率与变化 / 时间背景。supplies 是 supply 的复数，periods 也用复数；注意 often、during、of，decline 拼写。复盘：分意群慢速跟读→合并自然复述→遮住原文，重新听一次并听写。"
+        },
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "The research team measures soil moisture before and after each trial.",
+          "answer": "The research team measures soil moisture before and after each trial.",
+          "explanation": "11词，自评原词顺序匹配 __/11。意群：The research team / measures soil moisture / before and after each trial。作用：主语 / 测量的对象 / 测量时间。注意 The、measures 的词尾、before and after 中的 and；each 后 trial 用单数；moisture 注意拼写。复盘：分意群慢速跟读→合并自然复述→遮住原文，重新听一次并听写。"
+        }
+      ]
+    },
+    {
+      "type": "FIB",
+      "title": "Listening Fill in the Blanks (Type In)",
+      "instructions": "3分钟；先快速浏览7秒，播放一次（约30秒，自然语速），每空填写一个原词，听后核对拼写。官方现行 Score Guide 仅计入听力，每个正确拼写的词1分。",
+      "items": [
+        {
+          "prompt": "In dry regions, public parks can consume considerable amounts of water. One way to improve efficiency is to install ___ (1) that measure the moisture in the soil. The results allow gardeners to adjust their ___ (2) schedule instead of watering every day. Collecting rainwater can also reduce pressure on local ___ (3). However, the equipment requires regular ___ (4), and staff need training to use it effectively.",
+          "script": "In dry regions, public parks can consume considerable amounts of water. One way to improve efficiency is to install sensors that measure the moisture in the soil. The results allow gardeners to adjust their irrigation schedule instead of watering every day. Collecting rainwater can also reduce pressure on local reservoirs. However, the equipment requires regular maintenance, and staff need training to use it effectively.",
+          "answer": "1. sensors\n2. irrigation\n3. reservoirs\n4. maintenance",
+          "explanation": "按正确拼写的缺失词给分，每空1分，共4分；根据现行 Score Guide，此题只计入听力。① sensors 是复数，后面 that measure 提示复数；② irrigation（灌溉），irri- + -gation，不要写成 irritation；③ reservoirs（水库）有复数 s，注意 reservoir 拼写；④ maintenance（维护）通常不可数，注意不是 maintainance。先随录音定位空格，不要因纠结拼写而错过下一空；听完再检查。"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "title": "Academic Vocabulary & Collocations",
+      "instructions": "5分钟；从词库中选词填空，每词使用一次。再查看答案区学习中英文释义与例句。这是辅助训练，不是PTE官方独立题型。",
+      "items": [
+        {
+          "prompt": "The report compares water ___ across different types of buildings.",
+          "choices": [
+            "allocate",
+            "consumption",
+            "clarification",
+            "adjust",
+            "pressure",
+            "conserve"
+          ],
+          "answer": "consumption — monitor water consumption — track the amount of water used; 监测用水量",
+          "explanation": "Example: The council monitors water consumption in public buildings. consumption 是名词，consume 是动词。"
+        },
+        {
+          "prompt": "Small changes in daily habits can help people ___ natural resources for future generations.",
+          "choices": [
+            "allocate",
+            "consumption",
+            "clarification",
+            "adjust",
+            "pressure",
+            "conserve"
+          ],
+          "answer": "conserve — conserve natural resources — protect resources from unnecessary use; 节约、保护自然资源",
+          "explanation": "Example: Using rainwater can help conserve natural resources. conserve 强调避免浪费，不等于 consume（消耗）。"
+        },
+        {
+          "prompt": "Gardeners should ___ their irrigation schedule according to the weather.",
+          "choices": [
+            "allocate",
+            "consumption",
+            "clarification",
+            "adjust",
+            "pressure",
+            "conserve"
+          ],
+          "answer": "adjust — adjust a schedule — change a plan to suit new conditions; 调整计划或时间安排",
+          "explanation": "Example: We adjusted the testing schedule after identifying a technical problem. adjust sth to suit sth / according to sth。"
+        },
+        {
+          "prompt": "Collecting rainwater can reduce ___ on public water supplies.",
+          "choices": [
+            "allocate",
+            "consumption",
+            "clarification",
+            "adjust",
+            "pressure",
+            "conserve"
+          ],
+          "answer": "pressure — reduce pressure on — lessen the burden placed on something; 减轻……的压力",
+          "explanation": "Example: Online services can reduce pressure on administrative staff. 注意介词 on，不是 to。"
+        },
+        {
+          "prompt": "The council must ___ limited funds to essential maintenance projects.",
+          "choices": [
+            "allocate",
+            "consumption",
+            "clarification",
+            "adjust",
+            "pressure",
+            "conserve"
+          ],
+          "answer": "allocate — allocate funds to — assign money for a particular purpose; 将资金分配给……（间隔复习）",
+          "explanation": "Example: The department allocated funds to improve its computing facilities. allocate resources/funds to sth。"
+        },
+        {
+          "prompt": "If the water restrictions are unclear, residents should seek ___.",
+          "choices": [
+            "allocate",
+            "consumption",
+            "clarification",
+            "adjust",
+            "pressure",
+            "conserve"
+          ],
+          "answer": "clarification — seek clarification — request a clearer explanation; 请求澄清（昨日间隔复习）",
+          "explanation": "Example: We sought clarification about the research requirements. seek 的过去式是 sought；clarification 是名词，clarify 是动词。"
+        }
+      ]
+    }
+  ],
+  "review": "2分钟：记录RS首次匹配原词数/30、WFD首次按原词序正确拼写的词数/30，合计/60；另记遗漏意群、功能词错误、词尾错误及FIB /4、词汇 /6。挑错最多的两句按分意群跟读→合并复述→遮住原文重听复述或听写；RS回听检查发音是否清楚、节奏是否连贯。连续两次达到约85%（51/60）再考虑提高难度；当前无真实作答反馈，保持预设第1周难度。此自评不是官方预测分数。"
+}
