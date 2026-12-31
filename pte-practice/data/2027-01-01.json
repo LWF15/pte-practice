@@ -1,0 +1,193 @@
+{
+  "date": "2027-01-01",
+  "title": "Day 11 · Software Development & Project Management",
+  "topic": "软件开发与项目管理（意群专项第1周·第3天）",
+  "difficulty": "专项基础：9–11词，2–3个意群；易混音入门（预设难度）",
+  "minutes": 19,
+  "goal": "在自然语速下按原词序保留2–3个意群，同时辨别起始辅音和句末词尾，在复述和听写中避免混淆相似发音。",
+  "sections": [
+    {
+      "type": "RS",
+      "title": "Repeat Sentence · Chunk Memory",
+      "instructions": "4分钟；首次每句只听一次，立即口头复述，15秒内完成，录音一次。先独立答题，再看答案和意群解析。官方计入听力与口语，关注正确词序列、发音、流利度。",
+      "items": [
+        {
+          "prompt": "Listen and repeat the sentence exactly as you hear it.",
+          "script": "Developers should store their files in a secure location.",
+          "answer": "Developers should store their files in a secure location.",
+          "explanation": "9词，自评原词顺序匹配 __/9。意群：Developers / should store their files / in a secure location。作用：主语 / 应采取的动作及对象 / 存储位置。Developers 和 files 是复数；should 常弱读，不要漏 their、in a；secure 不要替换成 safe。复盘：分意群慢速跟读→合并自然复述→遮住原文重听一次并复述。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence exactly as you hear it.",
+          "script": "Each team member must test the application before the release.",
+          "answer": "Each team member must test the application before the release.",
+          "explanation": "10词，自评原词顺序匹配 __/10。意群：Each team member / must test the application / before the release。作用：主语 / 必须做的事 / 时间。Each 后 member 用单数；注意 must 和两处 the；不要漏 before。复盘：分意群慢速跟读→合并自然复述→遮住原文重听一次并复述。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence exactly as you hear it.",
+          "script": "The supervisor will review the changes during our next project meeting.",
+          "answer": "The supervisor will review the changes during our next project meeting.",
+          "explanation": "11词，自评原词顺序匹配 __/11。意群：The supervisor / will review the changes / during our next project meeting。作用：主语 / 将要做的事 / 时间。注意 The、will、the；changes 是复数；during our 不要听成 for our。复盘：分意群慢速跟读→合并自然复述→遮住原文重听一次并复述。"
+        }
+      ]
+    },
+    {
+      "type": "WFD",
+      "title": "Write from Dictation · Chunk Memory",
+      "instructions": "5分钟；每句首次只听一次，听完输入完整原句，每题建议45–60秒（训练限时，非官方单题限时）。坚持原词和原顺序，检查拼写和词尾。官方计入听力与写作，按正确拼写的原词给予部分分。",
+      "items": [
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "The first trial revealed a problem with the interface.",
+          "answer": "The first trial revealed a problem with the interface.",
+          "explanation": "9词，自评原词顺序匹配 __/9。意群：The first trial / revealed a problem / with the interface。作用：主语 / 发现的问题 / 问题涉及的对象。trial 是试验，不是 child；revealed 的过去式词尾 /d/、a、with the 不可漏；interface 注意拼写。复盘：分意群慢速跟读→合并自然复述→遮住原文重听一次并听写。"
+        },
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "All test results are stored in a separate project folder.",
+          "answer": "All test results are stored in a separate project folder.",
+          "explanation": "10词，自评原词顺序匹配 __/10。意群：All test results / are stored / in a separate project folder。作用：主语 / 被动语态 / 存放位置。results 是复数，are stored 不要漏 are 或过去分词词尾；注意 in a 和 separate 的拼写。复盘：分意群慢速跟读→合并自然复述→遮住原文重听一次并听写。"
+        },
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "The team must resolve these issues before updating the shared repository.",
+          "answer": "The team must resolve these issues before updating the shared repository.",
+          "explanation": "11词，自评原词顺序匹配 __/11。意群：The team / must resolve these issues / before updating the shared repository。作用：主语 / 必须完成的任务 / 时间。must、these 和 the 不可漏；issues 是复数，before 后接 updating；shared 和 repository 注意词尾及拼写。复盘：分意群慢速跟读→合并自然复述→遮住原文重听一次并听写。"
+        }
+      ]
+    },
+    {
+      "type": "MC",
+      "title": "Sound Discrimination · 易混音辨析（非官方辅助专项）",
+      "instructions": "3分钟；每题先听一次单词或短语，再选择听到的目标词，不提前查看朗读原文、答案或音标。完成四题后对照音标、例句，交替跟读和重测。每题自评1分，共4分，非官方PTE题型。",
+      "items": [
+        {
+          "prompt": "Listen once. Which word did you hear?",
+          "choices": [
+            "trial",
+            "child"
+          ],
+          "script": "trial",
+          "answer": "trial",
+          "explanation": "trial /ˈtraɪ.əl/（试验、试用）；child /tʃaɪld/（孩子）。两词不是严格最小对立体，都有 /aɪ/；trial 的 /tr/ 保留 r 的发音特征，澳洲英语中可具有类似 ch 的塞擦音，/ə/ 可很短；child 没有 /r/，词尾有 /d/，不一定有明显爆破。例句：The team ran a trial. / The child played outside. 先交替跟读，再随机重听。"
+        },
+        {
+          "prompt": "Listen once. Which word did you hear?",
+          "choices": [
+            "trial",
+            "child"
+          ],
+          "script": "child",
+          "answer": "child",
+          "explanation": "child /tʃaɪld/（孩子）；trial /ˈtraɪ.əl/（试验）。注意开头 /tʃ/ 后直接进入 /aɪ/，而 /tr/ 有 r 的发音特征；child 结尾 /ld/，trial 结尾 /əl/。发 child 时在 l 后完成 d 的舌尖闭塞，不必夸张爆破。例句：The child asked a question. / The trial ended yesterday. 先交替跟读，再随机重听。"
+        },
+        {
+          "prompt": "Listen once. Which word did you hear?",
+          "choices": [
+            "chain",
+            "train"
+          ],
+          "script": "train",
+          "answer": "train",
+          "explanation": "train /treɪn/（火车；训练），chain /tʃeɪn/（链条；链）。最小对照：后面的 /eɪn/ 相同，区别在 /tr/ 和 /tʃ/；train 的起始音有 r 的发音特征，chain 没有。例句：We train new staff every month. / The supply chain is complex. 交替跟读后重听。"
+        },
+        {
+          "prompt": "Listen once. Which word comes before 'today'?",
+          "choices": [
+            "filed",
+            "file"
+          ],
+          "script": "filed today",
+          "answer": "filed",
+          "explanation": "filed /faɪld/（已提交、已归档）与 file /faɪl/（提交、归档；文件）的关键区别是词尾 /d/。在 today 的 /t/ 前，/d/ 可能没有明显释放；听辨时留意词尾闭塞与整体节奏，不要求额外读出一个元音。例句：We filed the report yesterday. / We need to file the report today. 先听单词对照，再听短语并重测。"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "title": "Academic Vocabulary & Collocations",
+      "instructions": "5分钟；选词填空，每词使用一次；答完再学习中英文释义、搭配和例句。此部分非官方独立题型。",
+      "items": [
+        {
+          "prompt": "Error logs help developers ___ the exact cause of a system failure.",
+          "choices": [
+            "approval",
+            "resolve",
+            "allocate",
+            "secure",
+            "maintain",
+            "identify"
+          ],
+          "answer": "identify — identify the cause — recognise or determine why something happened; 确定原因（间隔复习）",
+          "explanation": "Example: The researchers identified the cause of the unexpected result. identify 是动词，identification 是名词。"
+        },
+        {
+          "prompt": "The team must ___ the conflict between the two software versions.",
+          "choices": [
+            "approval",
+            "resolve",
+            "allocate",
+            "secure",
+            "maintain",
+            "identify"
+          ],
+          "answer": "resolve — resolve a conflict — find a solution to a problem or disagreement; 解决冲突",
+          "explanation": "Example: The engineers resolved the conflict before deployment. resolve an issue / resolve a conflict。"
+        },
+        {
+          "prompt": "Researchers should ___ accurate records throughout the entire study.",
+          "choices": [
+            "approval",
+            "resolve",
+            "allocate",
+            "secure",
+            "maintain",
+            "identify"
+          ],
+          "answer": "maintain — maintain accurate records — keep information correct and up to date; 保持准确记录",
+          "explanation": "Example: We maintain detailed records of all software changes. maintain 是动词，maintenance 是名词。"
+        },
+        {
+          "prompt": "The project cannot begin until we obtain formal ___.",
+          "choices": [
+            "approval",
+            "resolve",
+            "allocate",
+            "secure",
+            "maintain",
+            "identify"
+          ],
+          "answer": "approval — obtain approval — receive official permission to proceed; 获得批准",
+          "explanation": "Example: The research team obtained approval before collecting data. approval 是名词，approve 是动词；obtain approval from someone。"
+        },
+        {
+          "prompt": "Confidential data should be stored on a ___ server.",
+          "choices": [
+            "approval",
+            "resolve",
+            "allocate",
+            "secure",
+            "maintain",
+            "identify"
+          ],
+          "answer": "secure — a secure server — a computer system protected from unauthorised access; 安全的服务器",
+          "explanation": "Example: The sensitive files are stored on a secure server. secure 可作形容词或动词；security 是名词。"
+        },
+        {
+          "prompt": "Project managers must ___ sufficient resources to the testing phase.",
+          "choices": [
+            "approval",
+            "resolve",
+            "allocate",
+            "secure",
+            "maintain",
+            "identify"
+          ],
+          "answer": "allocate — allocate resources to — assign available resources to a particular purpose; 将资源分配给……（间隔复习）",
+          "explanation": "Example: We allocated additional resources to the security audit. 注意 allocate sth to sth 的介词 to。"
+        }
+      ]
+    }
+  ],
+  "review": "2分钟：记录RS首次原词顺序匹配 __/30，WFD首次按原词序正确拼写 __/30，综合 __/60；另记意群遗漏、功能词和词尾错误。听辨 __/4；词汇 __/6。选错最多的两句分意群慢读、合并、遮住原文重听重做；RS回听检查发音与流利度。辨音错误记录正确词→误听词，在后续不同句子或短语中间隔复习。连续两次达到约85%（51/60）再考虑升难度；当前使用预设第1周难度。所有自评均非官方预测分数。"
+}
