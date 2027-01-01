@@ -1,0 +1,205 @@
+{
+  "date": "2027-01-02",
+  "title": "Day 12 · Housing & Community Planning",
+  "topic": "住房与社区规划（意群专项第1周·第4天）",
+  "difficulty": "专项基础：9–11词，2–3个意群；音辨巩固（预设难度）",
+  "minutes": 20,
+  "goal": "在自然语速下按原词序复现主语、动作及补充信息，保留功能词与单复数词尾；辨别相似辅音与词尾，并练习自然朗读。",
+  "sections": [
+    {
+      "type": "RS",
+      "title": "Repeat Sentence · Chunk Memory",
+      "instructions": "4分钟；首次每句只听一次，立即复述原句，15秒内完成，录音一次。官方计入听力与口语，关注正确词序列、发音、流利度。",
+      "items": [
+        {
+          "prompt": "Listen and repeat the sentence exactly as you hear it.",
+          "script": "Local planners should consider the needs of older residents.",
+          "answer": "Local planners should consider the needs of older residents.",
+          "explanation": "9词，自评原词顺序匹配 __/9。意群：Local planners / should consider the needs / of older residents。作用：主语 / 应考虑的事情 / 服务对象。planners、needs、residents 都是复数；should 可弱读，the 和 of 不要漏；older 不要改成 old。复盘：分意群慢速跟读→合并自然复述→遮住原文重听一次并复述。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence exactly as you hear it.",
+          "script": "The new housing project will include several affordable rental units.",
+          "answer": "The new housing project will include several affordable rental units.",
+          "explanation": "10词，自评原词顺序匹配 __/10。意群：The new housing project / will include / several affordable rental units。作用：主语 / 将来的动作 / 包含的内容。注意 The、will；several 后接复数 units；affordable 是形容词，不要用 afford 代替。复盘：分意群慢速跟读→合并自然复述→遮住原文重听一次并复述。"
+        },
+        {
+          "prompt": "Listen and repeat the sentence exactly as you hear it.",
+          "script": "Community groups provide practical support for people facing rising living costs.",
+          "answer": "Community groups provide practical support for people facing rising living costs.",
+          "explanation": "11词，自评原词顺序匹配 __/11。意群：Community groups / provide practical support / for people facing rising living costs。作用：主语 / 提供的帮助 / 帮助对象。groups、costs 为复数；support 在这里不可数；for people 后接 facing，不要自行加 who are。复盘：分意群慢速跟读→合并自然复述→遮住原文重听一次并复述。"
+        }
+      ]
+    },
+    {
+      "type": "WFD",
+      "title": "Write from Dictation · Chunk Memory",
+      "instructions": "5分钟；每句首次只听一次，输入完整原句。每题建议45–60秒（训练限时，非官方单题限时）。官方计入听力与写作，按正确拼写的原词给部分分；训练时同时检查原词顺序。",
+      "items": [
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "The survey tracks rental prices across several urban districts.",
+          "answer": "The survey tracks rental prices across several urban districts.",
+          "explanation": "9词，自评原词顺序匹配 __/9。意群：The survey / tracks rental prices / across several urban districts。作用：主语 / 研究的对象 / 覆盖范围。tracks 是第三人称单数；prices、districts 为复数；across 容易漏听，不要写成 cross。复盘：分意群慢速跟读→合并自然复述→遮住原文重听一次并听写。"
+        },
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "Residents can apply for assistance through the local housing office.",
+          "answer": "Residents can apply for assistance through the local housing office.",
+          "explanation": "10词，自评原词顺序匹配 __/10。意群：Residents / can apply for assistance / through the local housing office。作用：主语 / 可以申请的事项 / 申请渠道。can 容易弱读，apply 后保留 for；through the 不要漏；assistance 不是 assistant。复盘：分意群慢速跟读→合并自然复述→遮住原文重听一次并听写。"
+        },
+        {
+          "prompt": "Listen and type the sentence exactly as you hear it.",
+          "script": "Public consultation helps planners identify potential problems at an early stage.",
+          "answer": "Public consultation helps planners identify potential problems at an early stage.",
+          "explanation": "11词，自评原词顺序匹配 __/11。意群：Public consultation / helps planners identify potential problems / at an early stage。作用：主语 / 发挥的作用 / 时间阶段。helps 保留第三人称单数词尾；help sb do sth，此处没有 to；problems 为复数；at an early stage 不要漏 an。复盘：分意群慢速跟读→合并自然复述→遮住原文重听一次并听写。"
+        }
+      ]
+    },
+    {
+      "type": "MC",
+      "title": "Sound Discrimination · 易混音辨析（非官方辅助专项）",
+      "instructions": "3分钟；每题先听一次单词或短语，选出听到的目标词。先不看原文、音标与答案，答完再交替跟读并重测；每题自评1分，共4分。",
+      "items": [
+        {
+          "prompt": "Listen once. Which word follows 'a'?",
+          "choices": [
+            "trial",
+            "child"
+          ],
+          "script": "a child",
+          "answer": "child",
+          "explanation": "child /tʃaɪld/（孩子），trial /ˈtraɪ.əl/（试验）。child 没有 /r/，词尾为 /ld/；trial 的 /tr/ 带 r 的发音特征，末尾是 /əl/，弱读元音可很短。澳洲英语的 /tr/ 可能带类似 ch 的塞擦音，但不等于 /tʃ/。例句：A child joined the activity. / The council began a trial of the new service. 交替跟读两个词，再随机重听短语。"
+        },
+        {
+          "prompt": "Listen once. Which word did you hear?",
+          "choices": [
+            "cold",
+            "coal"
+          ],
+          "script": "cold",
+          "answer": "cold",
+          "explanation": "cold /kəʊld/（寒冷的），coal /kəʊl/（煤）。这里用英式词典音标，澳洲元音音质可能稍有差别。区别在词尾 /d/；发 cold 时舌尖在 /l/ 后完成闭塞，不一定听到明显爆破，不要额外加元音。例句：The apartment was cold in winter. / The region once depended on coal. 交替跟读并重听。"
+        },
+        {
+          "prompt": "Listen once. Which word follows 'the'?",
+          "choices": [
+            "price",
+            "prize"
+          ],
+          "script": "the prize",
+          "answer": "prize",
+          "explanation": "prize /praɪz/（奖品、奖项），price /praɪs/（价格）。/z/ 与 /s/ 都是摩擦音，/z/ 通常带声带振动，/s/ 不带；自然语流中词尾 /z/ 可部分清化，结合前面元音时长和摩擦声判断，不只依赖振动。例句：The team won a prize. / The price of housing increased. 交替跟读，再重听。"
+        },
+        {
+          "prompt": "Listen once. Which word follows 'a'?",
+          "choices": [
+            "trial",
+            "child"
+          ],
+          "script": "a trial",
+          "answer": "trial",
+          "explanation": "trial /ˈtraɪ.əl/（试验）与 child /tʃaɪld/（孩子）不是严格最小对立体。trial 开头保留 /r/ 特征、结尾没有 /d/，child 结尾有 /d/。注意自然语速下 /ə/ 可缩短；不要仅凭音节数量判断。例句：A trial may reveal design flaws. / A child needs a safe place to play. 合并冠词和目标词自然跟读，再随机重听。"
+        }
+      ]
+    },
+    {
+      "type": "RA",
+      "title": "Read Aloud",
+      "instructions": "2分钟；准备30–40秒，朗读全文一次，建议30秒内自然完成（训练限时；官方作答时间随文本长度而变）。可录音回听，不能随意替换或省略原词。现行官方 Score Guide 计入口语，关注内容、发音与流利度。",
+      "items": [
+        {
+          "prompt": "Affordable housing can improve access to employment, education and essential services. When new homes are built near public transport, residents may spend less time travelling. Urban planners must therefore consider both housing costs and the location of new developments.",
+          "answer": "Affordable housing can improve access to employment, education and essential services. When new homes are built near public transport, residents may spend less time travelling. Urban planners must therefore consider both housing costs and the location of new developments.",
+          "explanation": "共39词。朗读时按标点和语义短暂停顿：Affordable housing can improve access / to employment, education and essential services. / When new homes are built near public transport, / residents may spend less time travelling. / Urban planners must therefore consider both housing costs / and the location of new developments. 注意 employment、essential、therefore 和 developments，保持自然重音；不要漏掉复数 services、homes、costs、developments 及冠词 the。自评：正确朗读词数__/39；回听是否有不必要停顿、重复及不清晰发音，不用自评数字当作机器发音评分。"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "title": "Academic Vocabulary & Collocations",
+      "instructions": "4分钟；选择最合适的词填空，每词使用一次，答完再学习中英文释义和例句。此部分非官方独立题型。",
+      "items": [
+        {
+          "prompt": "Population growth has increased the ___ for rental housing.",
+          "choices": [
+            "potential",
+            "assistance",
+            "address",
+            "consultation",
+            "demand",
+            "affordable"
+          ],
+          "answer": "demand — demand for housing — the need or desire for available homes; 住房需求",
+          "explanation": "Example: Demand for affordable accommodation remains high. demand for + 名词。"
+        },
+        {
+          "prompt": "The new programme aims to make housing more ___ for low-income families.",
+          "choices": [
+            "potential",
+            "assistance",
+            "address",
+            "consultation",
+            "demand",
+            "affordable"
+          ],
+          "answer": "affordable — affordable housing — housing that people can reasonably pay for; 可负担住房",
+          "explanation": "Example: Affordable housing helps students manage their living expenses. affordable 是形容词，afford 是动词。"
+        },
+        {
+          "prompt": "Eligible residents can apply for financial ___ online.",
+          "choices": [
+            "potential",
+            "assistance",
+            "address",
+            "consultation",
+            "demand",
+            "affordable"
+          ],
+          "answer": "assistance — apply for assistance — request help or support; 申请援助",
+          "explanation": "Example: Students may apply for financial assistance during difficult periods. assistance 为不可数名词，此处不是 assistant（助理）。"
+        },
+        {
+          "prompt": "The planning committee held a public ___ before making its decision.",
+          "choices": [
+            "potential",
+            "assistance",
+            "address",
+            "consultation",
+            "demand",
+            "affordable"
+          ],
+          "answer": "consultation — hold a public consultation — seek opinions from the public before a decision; 举行公众咨询",
+          "explanation": "Example: The council held a public consultation on the proposed design. consultation 是名词，consult 是动词。"
+        },
+        {
+          "prompt": "Researchers must consider ___ risks before implementing a new policy.",
+          "choices": [
+            "potential",
+            "assistance",
+            "address",
+            "consultation",
+            "demand",
+            "affordable"
+          ],
+          "answer": "potential — potential risks — possible harms or problems that may occur; 潜在风险",
+          "explanation": "Example: The team identified potential risks before deploying the system. potential 可作形容词或名词。"
+        },
+        {
+          "prompt": "The council introduced several measures to ___ the shortage of rental housing.",
+          "choices": [
+            "potential",
+            "assistance",
+            "address",
+            "consultation",
+            "demand",
+            "affordable"
+          ],
+          "answer": "address — address a shortage — take action to deal with an insufficient supply; 应对短缺（间隔复习）",
+          "explanation": "Example: The project aims to address the shortage of reliable data. address the problem / address a concern，不加 with。"
+        }
+      ]
+    }
+  ],
+  "review": "2分钟：RS首次原词顺序匹配 __/30，WFD首次按原词序正确拼写 __/30，综合 __/60；记录意群遗漏、功能词错误和词尾错误；听辨 __/4、RA正确朗读词数 __/39、词汇 __/6。选两句错最多的RS/WFD分意群慢读→合并→遮住原文重听重做。RS和RA回听检查发音与流利度。辨音错误记录正确词→误听词，之后以不同短语和句子间隔复习。连续两次约85%（51/60）再考虑升难度；今天为预设第1周难度。以上均为训练自评，非官方预测分数。"
+}
